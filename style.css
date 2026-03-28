@@ -1,0 +1,113 @@
+body{
+    background-color: chocolate;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+.titulo{
+    font-size: 40px;
+}
+.criar, .editar{
+    height: 200px;
+    width: 400px;
+    font-size: 40px;
+    align-content: center;
+    text-align: center;
+    cursor: pointer;
+    background-color: rgb(253, 220, 112);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border: none;
+  }
+.criar:hover{
+  transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+  }
+.editar:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+  }
+.criar{
+  transform: scale(0.95);
+}
+.editar:active{
+    transform: scale(0.95);    
+  }
+.planner{
+    display: flex;
+    flex-direction: row;
+    justify-content: center; 
+    gap: 15px;
+}
+.cadastre-se, .login{
+    float: right;
+    height: 50px;
+    width: 200px;
+    font-size: 25px;
+    border-radius: 40px;
+    cursor: pointer;
+    background-color: rgb(253, 220, 112);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border: none;
+  }
+.cadastre-se:hover{
+  transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+.login:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+  }
+.cadastre-se:active{
+    transform: scale(0.95);
+  }
+.login:active{
+    transform: scale(0.95);
+  }
+.header {
+  display: flex;
+  gap: 10px;
+}
+.actions {
+  margin-left: auto;
+  display: flex;
+  gap: 10px;
+}
+.planner{
+    display: flex;
+    gap: 10px;
+}
+.logout{
+    height: 50px;
+    width: 200px;
+    font-size: 25px;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    background-color: rgb(253, 220, 112);
+    border: none;
+  }
+
+.logout:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+  }
+
+.logout:active{
+    transform: scale(0.95);
+  }
+p{
+    font-size:40px;
+  }
+.boas-vindas{
+  font-size: 70px;
+
+}
+.titulo{
+  font-size: 90px;
+}

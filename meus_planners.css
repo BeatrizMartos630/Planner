@@ -1,0 +1,38 @@
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: chocolate;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: rgb(255, 255, 255);
+}
+h1 {
+    margin-bottom: 20px;
+}
+.planners {
+    background-color: rgb(253, 220, 112);
+    width: 550px;
+    padding: 20px;
+    color: black;
+    text-align: center;
+    border-radius: 10px;
+}
+button{
+   color: rgb(0, 0, 0);
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    background-color: rgb(253, 220, 112);
+  }
+  button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+  }
+  button:active{
+    transform: scale(0.95);
+  }
